@@ -35,6 +35,8 @@ main{max-width:1192px;margin:0 auto;padding:26px 24px 48px}.hero{display:grid;gr
 .chart-grid{stroke:#dce5f1;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
 .chart-limit{stroke:#75869f;stroke-dasharray:7 4;vector-effect:non-scaling-stroke}
 .chart-crosshair{stroke:#7a8fa9;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
+.actor-handoff line{stroke:#7b49ae;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
+.actor-handoff text{fill:#73429f;font-weight:700}
 .length-meta{display:flex;gap:5px 16px;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:14px;padding:0 0 2px}
 @media(min-width:820px){.chart:not(.chart-compact) .plot{height:355px}}
 @media(max-width:720px){.overview-grid{gap:7px}.trend-card{padding:9px 7px 1px}.trend-card>strong{font-size:1.05rem}.trend-card>span{font-size:13px}.trend-card .plot text{font-size:15px}.length-panel{padding:12px 8px 8px}.length-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:0 3px 10px}.topinner{gap:8px}.top nav{gap:9px;font-size:13px}.brand{white-space:nowrap}.mark{width:26px;height:26px;margin-right:3px}.chart-readout{gap:5px 10px;font-size:13px}}
